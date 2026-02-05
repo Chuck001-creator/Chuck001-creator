@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QA Pulse — тестування програмного забезпечення</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-spotlight" id="cursorSpotlight" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#" class="logo">QA<span>Pulse</span></a>
+        <nav class="main-nav">
+          <a href="#about">Про платформу</a>
+          <a href="#programs">Програми</a>
+          <a href="#showcase">Слайди</a>
+          <a href="#tools">Інструменти</a>
+          <a href="#reviews">Відгуки</a>
+          <a href="#ai-lab">AI Lab</a>
+        </nav>
+        <button class="btn btn-secondary" id="authTrigger">Увійти</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero reveal">
+        <div class="container hero-grid">
+          <div>
+            <p class="tag">🚀 Онлайн-платформа для майбутніх QA</p>
+            <h1>Освой тестування ПЗ та отримай свій перший офер у QA</h1>
+            <p class="subtitle">
+              Практичні модулі, живі ментори, трекінг прогресу та особистий кабінет для навчання.
+            </p>
+            <div class="hero-actions">
+              <button class="btn" id="startNow">Почати зараз</button>
+              <a class="btn btn-secondary" href="#programs">Дивитися програми</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h3>Що всередині?</h3>
+            <ul>
+              <li>✔ Manual + API + Basic Automation</li>
+              <li>✔ Практичні чек-листи та test cases</li>
+              <li>✔ Тренажер баг-репортів</li>
+              <li>✔ Особистий кабінет з аналітикою</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="showcase" class="section section-alt reveal">
+        <div class="container">
+          <h2>Динамічні слайди навчання</h2>
+          <p class="subtitle">Перемикай слайди, щоб побачити процес навчання на платформі.</p>
+          <div class="slider">
+            <button class="slider-btn" id="prevSlide" aria-label="Попередній слайд">←</button>
+            <div class="slides" id="slides">
+              <article class="slide active">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80" alt="Тестування веб-застосунку" />
+                <div class="slide-caption">Практика manual testing на реальних UI-кейсах.</div>
+              </article>
+              <article class="slide">
+                <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1200&q=80" alt="API запити" />
+                <div class="slide-caption">Модуль API Testing: Postman, колекції та автоматизація перевірок.</div>
+              </article>
+              <article class="slide">
+                <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&w=1200&q=80" alt="Команда аналізує баги" />
+                <div class="slide-caption">Симуляція командної роботи: баг-репорти, пріоритезація та ретести.</div>
+              </article>
+            </div>
+            <button class="slider-btn" id="nextSlide" aria-label="Наступний слайд">→</button>
+          </div>
+          <div class="slide-dots" id="slideDots"></div>
+        </div>
+      </section>
+
+      <section id="about" class="section reveal">
+        <div class="container">
+          <h2>Чому QA Pulse?</h2>
+          <div class="cards">
+            <article class="card"><h3>Навчання через практику</h3><p>Практичні завдання та реальні кейси.</p></article>
+            <article class="card"><h3>Кар'єрний трек</h3><p>Підготовка CV, LinkedIn, mock-інтерв'ю.</p></article>
+            <article class="card"><h3>Підтримка ментора</h3><p>Регулярний фідбек по домашках.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="programs" class="section section-alt reveal">
+        <div class="container">
+          <h2>Програми навчання</h2>
+          <div class="cards">
+            <article class="card"><p class="level">Starter</p><h3>Manual QA Base</h3><p>SDLC/STLC, Jira, TestRail.</p></article>
+            <article class="card"><p class="level">Middle</p><h3>API Testing</h3><p>Postman, Swagger, контрактне тестування.</p></article>
+            <article class="card"><p class="level">Pro</p><h3>Automation Basics</h3><p>Playwright, JS, CI/CD.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="tools" class="section reveal">
+        <div class="container">
+          <h2>Інструменти платформи</h2>
+          <div class="tools-grid">
+            <div class="tool-item">📋 Генератор чек-листів</div>
+            <div class="tool-item">🐞 Тренажер bug report</div>
+            <div class="tool-item">🔍 Трекер прогресу</div>
+            <div class="tool-item">📈 QA-метрики в кабінеті</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews" class="section section-alt reveal">
+        <div class="container">
+          <h2>Що кажуть студенти</h2>
+          <div class="cards two-cols">
+            <article class="card"><p>«За 4 місяці перейшла в Manual QA.»</p><strong>— Олена</strong></article>
+            <article class="card"><p>«API-модуль максимально практичний.»</p><strong>— Артем</strong></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="ai-lab">
+        <div class="container">
+          <h2>AI QA Lab — сучасний формат підготовки</h2>
+          <div class="cards two-cols">
+            <article class="card glow-card">
+              <h3>🤖 AI-помічник тестувальника</h3>
+              <p>Генерує чеклісти, edge-cases та preconditions прямо у браузері.</p>
+            </article>
+            <article class="card glow-card">
+              <h3>⚡ Smart Interview Mode</h3>
+              <p>Сценарії технічних питань із миттєвим фідбеком і підказками.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="cabinet">
+        <div class="container">
+          <h2>Особистий кабінет</h2>
+          <div id="dashboard" class="dashboard hidden">
+            <div class="dashboard-top">
+              <h3 id="welcomeMessage"></h3>
+              <button class="btn btn-secondary" id="logoutBtn">Вийти</button>
+            </div>
+            <div class="dashboard-grid">
+              <article class="card stat"><p>Прогрес курсу</p><h4 class="metric" data-target="62" data-suffix="%">0%</h4></article>
+              <article class="card stat"><p>Виконано завдань</p><h4 class="metric" data-target="18" data-suffix=" / 29">0 / 29</h4></article>
+              <article class="card stat"><p>Рейтинг профілю</p><h4 class="metric" data-target="8.7" data-decimals="1" data-suffix=" / 10">0.0 / 10</h4></article>
+            </div>
+          </div>
+          <p id="guestHint">Увійдіть або зареєструйтесь, щоб переглянути особисту статистику.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="container"><p>© 2026 QA Pulse.</p><p>Founder and CEO: Chuck</p></div></footer>
+
+    <dialog id="authDialog">
+      <div class="auth-tabs">
+        <button id="showLogin" class="tab-btn active" type="button">Вхід</button>
+        <button id="showRegister" class="tab-btn" type="button">Реєстрація</button>
+      </div>
+
+      <form class="auth-form" id="loginForm">
+        <h3>Вхід в особистий кабінет</h3>
+        <label>Email<input type="email" id="loginEmail" required /></label>
+        <label>Пароль<input type="password" id="loginPassword" required minlength="8" /></label>
+        <p class="form-message" id="loginMessage"></p>
+        <menu>
+          <button class="btn btn-secondary" type="button" id="cancelDialog">Скасувати</button>
+          <button class="btn" type="submit">Увійти</button>
+        </menu>
+      </form>
+
+      <form class="auth-form hidden" id="registerForm">
+        <h3>Реєстрація</h3>
+        <label>Ім'я<input type="text" id="firstName" required minlength="2" /></label>
+        <label>Прізвище<input type="text" id="lastName" required minlength="2" /></label>
+        <label>Email<input type="email" id="registerEmail" required /></label>
+        <label>Телефон<input type="tel" id="phone" required pattern="\+?[0-9]{10,15}" /></label>
+        <label>Пароль<input type="password" id="registerPassword" required minlength="8" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{8,}" /></label>
+        <label>Підтвердження пароля<input type="password" id="confirmPassword" required minlength="8" /></label>
+        <p class="form-message" id="registerMessage"></p>
+        <menu>
+          <button class="btn btn-secondary" type="button" id="cancelDialog2">Скасувати</button>
+          <button class="btn" type="submit">Зареєструватися</button>
+        </menu>
+      </form>
+    </dialog>
+
+
+    <button class="command-trigger" id="commandTrigger" aria-label="Відкрити швидке меню">⌘K</button>
+
+    <dialog id="commandPalette">
+      <form method="dialog" class="command-shell">
+        <input id="commandInput" type="text" placeholder="Швидкий перехід: hero, програми, кабінет..." />
+        <div id="commandList" class="command-list"></div>
+      </form>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
